@@ -1,4 +1,4 @@
-## Interface: 11509, 16001, 20506, 38001, 38002, 50504, 120105
+## Interface: 11509, 16001, 20506, 38002, 50504, 120107
 ## Title: |CFF29C0E3M|r|CFF5493FFa|r|CFF854FE3U|r|CFFA632E3I|r |CFFB8B8B8Installer|r
 ## Notes: Installer for the MaUI ElvUI profile and its addon profiles.
 ## Notes-deDE: Installer für das MaUI ElvUI-Profil und die passenden Addon-Profile.
